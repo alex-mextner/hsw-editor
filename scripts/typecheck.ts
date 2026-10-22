@@ -15,6 +15,7 @@ const projects = [
   'packages/core',
   'packages/bank',
   'packages/draw',
+  'packages/tools',
   'apps/server',
   'apps/web',
 ];
