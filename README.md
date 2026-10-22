@@ -19,6 +19,7 @@ It runs without the daemon, so photo fitting and saved walls need the local inst
 apps/web        Vite + React 19 + R3F + shadcn (base-ui) + Tailwind v4, PWA
 apps/server     Bun daemon: REST/SSE, wall store, asset serving
 packages/core   wall schema, ops, validation
+packages/overlay photo calibration, rectification, wall<->photo mapping, snapping (pure)
 packages/bank   HSW element bank index
 services/vision Python sidecar (uv + FastAPI): detect, segment, calibrate, fit
 cli/hsw_editor.py  lifecycle CLI on the shared agent-tools service manager
@@ -84,6 +85,7 @@ into `vendor/state-lib/` (gitignored; override the source with `STATE_LIB_RUNTIM
 - [#22](https://github.com/alex-mextner/hsw-editor/issues/22) (v) Release, packaging and systemd autostart
 - [#23](https://github.com/alex-mextner/hsw-editor/issues/23) (w) Domain hsw-editor.rs and landing page
 - [#24](https://github.com/alex-mextner/hsw-editor/issues/24) (x) i18n ru/en
+- [#30](https://github.com/alex-mextner/hsw-editor/issues/30) (y) WYSIWYG photo overlay: calibrate a photo of the real wall, drag and size holders on it, snapped to what is buildable
 
 Full design: [docs/specs/2026-10-22-hsw-editor-design.md](docs/specs/2026-10-22-hsw-editor-design.md). Agent rules: [AGENTS.md](AGENTS.md).
 
