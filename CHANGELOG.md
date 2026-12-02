@@ -8,6 +8,12 @@ needs an entry here first.
 
 ### Added
 
+- Tool Library (`apps/web/src/features/tools`, [docs/tools.md](docs/tools.md#ui-tool-library-and-add-from-photo), #46): the Tools tab lists
+  built-in classes and the user's tools with generated thumbnails, grouped by type, searchable in ru/en and filterable by tag;
+  click or drag a tool onto the wall; detail page with live 3D preview, parameters, materials and the holding interface; the
+  inspector's "Suggested holders" now rank with `@hsw-editor/compat`; the "Add from photo" wizard (review grid, class
+  override, merge/split, dimensions, 3D preview, comparison with built-in candidates) and four palette commands.
+- `@hsw-editor/tools/contract`: browser-safe zod schemas and types of the tool library and import drafts.
 - Wall document schema, invertible op reducer and history (`packages/core`): `Wall`, `WallItem`, `Photo`, `ModelRef`,
   16 ops with `applyOp(wall, op) -> { wall, inverse }`, collision/bounds warnings, `schemaVersion` migration hook.
 - Wall store (`~/.local/share/hsw-editor/walls/<id>`, `HSW_EDITOR_HOME`): atomic `wall.json`, fsynced `history.jsonl`,
